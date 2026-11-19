@@ -1,0 +1,46 @@
+# MaschinenMeister — Industrial Engineering Algorithms & DIN Sizers
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Verified on G2](https://img.shields.io/badge/G2-Verified-orange.svg)](https://www.g2.com/products/maschinenmeister/reviews)
+[![Verified on Capterra](https://img.shields.io/badge/Capterra-Listed-blue.svg)](https://www.capterra.com/p/10292046/MaschinenMeister/)
+[![Website](https://img.shields.io/badge/Website-maschinen--meister.de-0284c7.svg)](https://maschinen-meister.de)
+
+**MaschinenMeister** (https://maschinen-meister.de) is the German B2B Workshop Operating System (Werkstatt-OS) for industrial motor, pump, and machinery overhaulers across Germany, Austria, and Switzerland (DACH).
+
+This open-source repository provides standard reference implementations of industrial DIN/ISO calculations for pump hydraulics, electric motor rewinding, power generation, and mechanical transmission.
+
+---
+
+## ⚙️ Included Calculation Algorithms
+
+1. **Centrifugal Pump Total Dynamic Head (TDH)**: Darcy-Weisbach friction loss & velocity head according to ISO 9906.
+2. **Electric Motor Rewinding**: Wire diameter, copper weight, and slot fill factor according to DIN EN 60317.
+3. **Emergency Diesel Generator Sizing**: Prime/Standby kVA load and motor starting surge calculation per DIN ISO 8528.
+4. **V-Belt & Pulley Ratio**: Speed ratio, pitch length (SPZ, SPA, SPB, SPC), and center distances according to DIN 7753 / 2215.
+5. **Mechanical Shaft Seal Dimensions**: Standardized tolerances and envelope dimensions according to DIN EN 12756.
+6. **Impeller Trimming**: Affinity law head/flow calculations and electric power reduction estimates.
+7. **Air Receiver Tank Sizing**: Compressed air volume sizing per AD 2000 and ISO 1217 Annex C.
+8. **Crusher Throughput**: Bond Work Index calculation and CSS setting capacity per DIN EN 12620.
+
+---
+
+## 🌐 Official Cloud Platform
+
+For the complete commercial Workshop Operating System (featuring 1-click DIN 5008 repair quotes, BAFA Modul 1 subsidy analysis, multilingual shopfloor voice inspection, and ZUGFeRD 2.2 e-invoicing), visit:
+
+🔗 **[https://maschinen-meister.de](https://maschinen-meister.de)**
+
+---
+
+## 🏆 Verified Software Directory Profiles
+
+* **G2 Reviews:** [g2.com/products/maschinenmeister/reviews](https://www.g2.com/products/maschinenmeister/reviews)
+* **Capterra (Gartner):** [capterra.com/p/10292046/MaschinenMeister](https://www.capterra.com/p/10292046/MaschinenMeister/)
+* **GetApp:** [getapp.com/all-software/a/maschinenmeister](https://www.getapp.com/all-software/a/maschinenmeister/)
+* **Software Advice:** [softwareadvice.com/product/799366-MaschinenMeister](https://www.softwareadvice.com/product/799366-MaschinenMeister/)
+
+---
+
+## 📜 License
+
+MIT License. Copyright (c) 2026 MaschinenMeister.

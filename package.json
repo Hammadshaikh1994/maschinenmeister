@@ -1,0 +1,25 @@
+{
+  "name": "@maschinenmeister/core",
+  "version": "1.0.0",
+  "description": "Open-source DIN/ISO engineering calculation algorithms and specifications for industrial machinery repair shops.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "maschinenmeister",
+    "din-normen",
+    "pump-head",
+    "stator-rewind",
+    "bafa-modul-1",
+    "zugferd"
+  ],
+  "author": "Hammad Masood Shaikh (MaschinenMeister)",
+  "license": "MIT",
+  "homepage": "https://maschinen-meister.de",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hammadshaikh1994/maschinenmeister.git"
+  }
+}
