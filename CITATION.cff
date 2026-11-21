@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 authors:
   - family-names: "Shaikh"
     given-names: "Hammad"
+    orcid: "https://orcid.org/0009-0003-5986-2916"
     affiliation: "MaschinenMeister"
 title: "MaschinenMeister: Open-Source Industrial Engineering Algorithms & DIN/ISO Sizers"
 version: 1.0.0

@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24419118.svg)](https://doi.org/10.5281/zenodo.24419118)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--5986--2916-A6CE39.svg)](https://orcid.org/0009-0003-5986-2916)
 [![Verified on G2](https://img.shields.io/badge/G2-Verified-orange.svg)](https://www.g2.com/products/maschinenmeister/reviews)
 [![Verified on Capterra](https://img.shields.io/badge/Capterra-Listed-blue.svg)](https://www.capterra.com/p/10292046/MaschinenMeister/)
 [![Website](https://img.shields.io/badge/Website-maschinen--meister.de-0284c7.svg)](https://maschinen-meister.de)
@@ -35,6 +36,7 @@ For the complete commercial Workshop Operating System (featuring 1-click DIN 500
 
 ## 🏆 Verified Software Directory Profiles & Citations
 
+* **Author ORCID:** [0009-0003-5986-2916](https://orcid.org/0009-0003-5986-2916)
 * **Zenodo DOI:** [10.5281/zenodo.24419118](https://doi.org/10.5281/zenodo.24419118)
 * **Zenodo Record:** [zenodo.org/records/24419118](https://zenodo.org/records/24419118)
 * **G2 Reviews:** [g2.com/products/maschinenmeister/reviews](https://www.g2.com/products/maschinenmeister/reviews)
