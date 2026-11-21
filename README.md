@@ -1,6 +1,7 @@
 # MaschinenMeister — Industrial Engineering Algorithms & DIN Sizers
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24419118.svg)](https://doi.org/10.5281/zenodo.24419118)
 [![Verified on G2](https://img.shields.io/badge/G2-Verified-orange.svg)](https://www.g2.com/products/maschinenmeister/reviews)
 [![Verified on Capterra](https://img.shields.io/badge/Capterra-Listed-blue.svg)](https://www.capterra.com/p/10292046/MaschinenMeister/)
 [![Website](https://img.shields.io/badge/Website-maschinen--meister.de-0284c7.svg)](https://maschinen-meister.de)
@@ -32,12 +33,33 @@ For the complete commercial Workshop Operating System (featuring 1-click DIN 500
 
 ---
 
-## 🏆 Verified Software Directory Profiles
+## 🏆 Verified Software Directory Profiles & Citations
 
+* **Zenodo DOI:** [10.5281/zenodo.24419118](https://doi.org/10.5281/zenodo.24419118)
+* **Zenodo Record:** [zenodo.org/records/24419118](https://zenodo.org/records/24419118)
 * **G2 Reviews:** [g2.com/products/maschinenmeister/reviews](https://www.g2.com/products/maschinenmeister/reviews)
 * **Capterra (Gartner):** [capterra.com/p/10292046/MaschinenMeister](https://www.capterra.com/p/10292046/MaschinenMeister/)
 * **GetApp:** [getapp.com/all-software/a/maschinenmeister](https://www.getapp.com/all-software/a/maschinenmeister/)
 * **Software Advice:** [softwareadvice.com/product/799366-MaschinenMeister](https://www.softwareadvice.com/product/799366-MaschinenMeister/)
+
+---
+
+## 📖 Citation
+
+If you use these algorithms or standards implementations in your research, software, or technical reports, please cite this repository using the following metadata:
+
+```bibtex
+@software{maschinenmeister_algorithms_2026,
+  author       = {Hammad Shaikh and MaschinenMeister Contributors},
+  title        = {MaschinenMeister: Open-Source Industrial Engineering Algorithms \& DIN/ISO Sizers},
+  month        = nov,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.24419118},
+  url          = {https://doi.org/10.5281/zenodo.24419118}
+}
+```
 
 ---
 

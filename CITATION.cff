@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Shaikh"
+    given-names: "Hammad"
+    affiliation: "MaschinenMeister"
+title: "MaschinenMeister: Open-Source Industrial Engineering Algorithms & DIN/ISO Sizers"
+version: 1.0.0
+doi: 10.5281/zenodo.24419118
+date-released: 2026-11-20
+url: "https://maschinen-meister.de"
+repository-code: "https://github.com/Hammadshaikh1994/maschinenmeister"
+keywords:
+  - "mechanical-engineering"
+  - "pump-hydraulics"
+  - "din-en-iso-9906"
+  - "motor-rewind"
+  - "din-en-60317"
+  - "generator-sizing"
+  - "din-iso-8528"
+  - "shaft-seals"
+  - "din-en-12756"
+  - "workshop-management"
+license: MIT
