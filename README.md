@@ -6,6 +6,7 @@
 [![Verified on G2](https://img.shields.io/badge/G2-Verified-orange.svg)](https://www.g2.com/products/maschinenmeister/reviews)
 [![Verified on Capterra](https://img.shields.io/badge/Capterra-Listed-blue.svg)](https://www.capterra.com/p/10292046/MaschinenMeister/)
 [![Website](https://img.shields.io/badge/Website-maschinen--meister.de-0284c7.svg)](https://maschinen-meister.de)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hammad%20Shaikh-0A66C2.svg?logo=linkedin)](https://www.linkedin.com/in/hammad-shaikh-maschinenmeister/)
 
 **MaschinenMeister** (https://maschinen-meister.de) is the German B2B Workshop Operating System (Werkstatt-OS) for industrial motor, pump, and machinery overhaulers across Germany, Austria, and Switzerland (DACH).
 
@@ -36,6 +37,7 @@ For the complete commercial Workshop Operating System (featuring 1-click DIN 500
 
 ## 🏆 Verified Software Directory Profiles & Citations
 
+* **Author & Architect:** [Hammad Shaikh (LinkedIn)](https://www.linkedin.com/in/hammad-shaikh-maschinenmeister/) · [GitHub (@Hammadshaikh1994)](https://github.com/Hammadshaikh1994)
 * **Author ORCID:** [0009-0003-5986-2916](https://orcid.org/0009-0003-5986-2916)
 * **Zenodo DOI:** [10.5281/zenodo.24419118](https://doi.org/10.5281/zenodo.24419118)
 * **Zenodo Record:** [zenodo.org/records/24419118](https://zenodo.org/records/24419118)
